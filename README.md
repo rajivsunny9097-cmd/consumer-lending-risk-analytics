@@ -32,7 +32,7 @@ The project uses the following datasets supplied for the case study:
 
 The two loan datasets are connected using `SK_ID_CURR`. An applicant can have multiple previous-loan records, so repeated `SK_ID_CURR` values in the previous-loans dataset are expected and should not automatically be treated as duplicate records.
 
-**Data availability:** The raw datasets are not included in this repository by default. Add them locally in the `data/` folder if you have permission to share them. Do not upload confidential, licensed or otherwise restricted data.
+**Data availability:** https://drive.google.com/drive/folders/1km3ZdkqRKP1nCaB8fH6BvYYdbybKZQ8-?usp=sharing
 
 ## Project Workflow
 
