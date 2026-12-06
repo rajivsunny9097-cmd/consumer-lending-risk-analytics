@@ -98,8 +98,6 @@ The notebook uses Python-based data analysis and visualisation. Add or update th
 
 ## Repository Structure
 
-A suggested GitHub structure is:
-
 ```text
 consumer-lending-risk-insights/
 │
@@ -107,18 +105,10 @@ consumer-lending-risk-insights/
 ├── notebooks/
 │   └── Consumer_Lending_Risk_EDA_Notebook.ipynb
 │
-├── data/
-│   └── (place permitted input datasets here; do not commit restricted data)
 │
 ├── reports/
 │   ├── Consumer_Lending_Risk_Insights_Presentation.pptx
-│   └── Consumer_Lending_Actionable_Credit_Policy_Strategy.docx
-│
-├── visualizations/
-│   └── (exported charts used in the README or reports)
-│
-├── requirements.txt
-└── .gitignore
+│   └── Consumer_Lending_Actionable_Credit_Policy_Strategy.
 ```
 
 Adjust the file names and folders to match the files actually committed to your repository.
@@ -177,6 +167,6 @@ These are analytical recommendations, not a validated automated credit-scoring m
 
 ## Author
 
-**Uttkarsh Chavan**
+**RAJIV RANJAN**
 
 Educational project – Consumer Lending Risk Analytics.
